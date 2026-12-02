@@ -4,7 +4,7 @@ _Estudiante de Ingeniería de Software (décimo ciclo), desarrollador Full Stack
 
 </div>
 
-<br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/>
 
 
 <p align="center"><code>velardesoft@gmail.com</code></p>
