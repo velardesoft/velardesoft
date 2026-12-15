@@ -1,10 +1,14 @@
 <div align="center">
 
-_Estudiante de Ingeniería de Software (décimo ciclo), desarrollador Full Stack y ciberseguridad. Actualmente me desempeño como investigador en teledetección y procesamiento de imágenes en **INICTEL-UNI**. Tengo experiencia en monolito modular y microservicios, aplicando buenas prácticas de desarrollo como los principios SOLID y el patrón CQRS._
+### Software Engineer & Remote Sensing Researcher
+
+_Final-year Software Engineering student specializing in **High-Performance Computing (HPC)**, **Remote Sensing**, and **Full-Stack Architecture**._
+
+  **Research @ INICTEL-UNI** High-resolution satellite/aerial image processing and HPC for mapping Amazonian palm ecosystems (*aguajales*, *huasaí*, and *ungurahui*).
+  **Geospatial & AI Systems** Development of interactive geoportals (**OpenLayers**) and conversational **RAG** systems powered by **Gemma** models and vector databases.
+  **Software Architecture** Modular Monoliths and Microservices built with **SOLID** principles, **CQRS**, and a **Cybersecurity** mindset.
 
 </div>
 
-<br/><br/><br/><br/>
+📫 **Contact:** `velardesoft@gmail.com`
 
-
-<p align="center"><code>velardesoft@gmail.com</code></p>
